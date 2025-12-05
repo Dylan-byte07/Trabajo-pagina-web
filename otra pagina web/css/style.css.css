@@ -1,0 +1,135 @@
+body {
+    background: #f0e2a4;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: #181818;
+    margin: 0;
+    padding: 0;
+}
+
+#main_wrapper {
+    width: 900px;
+    margin: auto;
+}
+
+/* Encabezado */
+header {
+    background: #ffffff;
+    border-bottom: 3px solid #c9c9c9;
+    padding: 15px;
+}
+
+#main_title img {
+    width: 60px;
+    vertical-align: middle;
+}
+
+#main_title h1 {
+    display: inline-block;
+    font-size: 2.4em;
+    margin: 0;
+}
+
+nav {
+    text-align: right;
+    margin-top: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #181818;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b10000;
+    border-bottom: 2px solid #b10000;
+}
+
+/* Banner */
+#banner_image {
+    margin-top: 20px;
+    height: 200px;
+    border-radius: 5px;
+    background: url('images/sanfrancisco.jpg') no-repeat center/cover;
+    position: relative;
+    box-shadow: 0px 4px 4px #1c1a19;
+}
+
+#banner_description {
+    position: absolute;
+    bottom: 0;
+    background: rgba(24,24,24,0.8);
+    color: #fff;
+    width: 100%;
+    padding: 10px;
+    border-radius: 0 0 5px 5px;
+}
+
+.red_button {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: #b10000;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* Contenido */
+section {
+    margin-top: 20px;
+}
+
+article, aside {
+    display: inline-block;
+    vertical-align: top;
+}
+
+article {
+    width: 600px;
+    text-align: justify;
+    margin-right: 15px;
+}
+
+aside {
+    width: 250px;
+    background: #706b64;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px #1c1a19;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 30px;
+    border-top: 3px solid #c9c9c9;
+    padding: 20px 0;
+}
+
+footer div {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+}
+
+footer ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+footer a {
+    color: #b10000;
+    text-decoration: none;
+}
